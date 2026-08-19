@@ -1,0 +1,73 @@
+.badge {
+  min-height: 24px;
+  border-radius: 999px;
+  padding: 5px 8px;
+  display: inline-flex;
+  align-items: center;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.badge-green {
+  color: #047857;
+  background: #ecfdf5;
+}
+
+.badge-red {
+  color: #b91c1c;
+  background: #fef2f2;
+}
+
+.badge-yellow {
+  color: #b45309;
+  background: #fffbeb;
+}
+
+.badge-blue {
+  color: #1d4ed8;
+  background: #eff6ff;
+}
+
+.badge-gray {
+  color: #475569;
+  background: #f1f5f9;
+}
+
+.toast {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 40;
+  max-width: min(420px, calc(100vw - 48px));
+  border-radius: var(--radius);
+  padding: 13px 16px;
+  color: var(--white);
+  background: var(--ink);
+  box-shadow: var(--shadow);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(8px);
+  transition:
+    opacity 0.18s ease,
+    transform 0.18s ease;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.state-message {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 28px;
+  color: var(--muted);
+  background: var(--white);
+  text-align: center;
+}
+
+.state-message-error {
+  border-color: #fecaca;
+  color: #b91c1c;
+  background: #fef2f2;
+}

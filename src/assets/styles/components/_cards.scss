@@ -1,0 +1,135 @@
+@use '../abstracts/mixins' as *;
+
+.stat-card,
+.card,
+.resource-card,
+.quick-action {
+  @include surface-card;
+}
+
+.stat-card {
+  min-height: 128px;
+  padding: 18px;
+
+  p {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  strong {
+    display: block;
+    margin-top: 8px;
+    color: var(--ink);
+    font-family: var(--mono);
+    font-size: 28px;
+    line-height: 1.2;
+  }
+
+  small {
+    display: block;
+    margin-top: 6px;
+    color: var(--jade);
+    font-size: 12px;
+  }
+}
+
+.tone-warning {
+  color: var(--warning) !important;
+}
+
+.tone-danger {
+  color: var(--danger) !important;
+}
+
+.card-head {
+  min-height: 64px;
+  border-bottom: 1px solid var(--line);
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  h3 {
+    margin: 0;
+    font-size: 16px;
+  }
+}
+
+.card-body {
+  padding: 18px;
+}
+
+.stack-top {
+  margin-top: 18px;
+}
+
+.resource-card,
+.quick-action {
+  min-height: 176px;
+  padding: 18px;
+  color: inherit;
+  text-align: left;
+
+  h3,
+  strong {
+    display: block;
+    margin: 10px 0 8px;
+    color: var(--ink);
+    font-family: var(--mono);
+    font-size: 16px;
+    line-height: 1.25;
+  }
+
+  p,
+  span:last-child {
+    color: var(--muted);
+    font-size: 13px;
+  }
+
+  p {
+    min-height: 40px;
+  }
+}
+
+.clickable-card,
+.quick-action {
+  cursor: pointer;
+
+  &:hover {
+    border-color: #bfdbfe;
+    box-shadow: var(--shadow);
+  }
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+}
+
+.resource-meta {
+  margin-top: 16px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  border-radius: 6px;
+  padding: 4px 7px;
+  color: var(--royal);
+  background: #eff6ff;
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.pill-muted {
+  color: #64748b;
+  background: #f1f5f9;
+}

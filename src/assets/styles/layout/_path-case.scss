@@ -1,0 +1,229 @@
+@use '../abstracts/mixins' as *;
+
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  background: var(--bg);
+
+  @include respond-to(mobile) {
+    grid-template-columns: 76px minmax(0, 1fr);
+  }
+}
+
+.sidebar {
+  min-height: 100vh;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  background: var(--ink);
+  color: #cbd5e1;
+  padding: 24px 18px;
+
+  @include respond-to(mobile) {
+    padding: 18px 8px;
+  }
+}
+
+.side-brand {
+  margin: 4px 8px 28px;
+  color: var(--white);
+
+  .brand-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 14px;
+  }
+
+  @include respond-to(mobile) {
+    justify-content: center;
+    margin-inline: 0;
+
+    span {
+      display: none;
+    }
+  }
+}
+
+.nav-section {
+  margin: 22px 10px 8px;
+  color: #64748b;
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+
+  @include respond-to(mobile) {
+    display: none;
+  }
+}
+
+.nav-item {
+  width: 100%;
+  min-height: 44px;
+  border: 0;
+  border-radius: var(--radius);
+  margin: 4px 0;
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #cbd5e1;
+  background: transparent;
+  text-align: left;
+
+  &:hover,
+  &.active {
+    color: var(--white);
+    background: #1e293b;
+  }
+
+  &.active {
+    box-shadow: inset 3px 0 0 var(--jade);
+  }
+
+  @include respond-to(mobile) {
+    justify-content: center;
+    padding-inline: 8px;
+  }
+}
+
+.nav-icon {
+  width: 28px;
+  min-width: 28px;
+  height: 24px;
+  border-radius: 6px;
+  display: inline-grid;
+  place-items: center;
+  color: #dbeafe;
+  background: rgba(148, 163, 184, 0.12);
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.nav-label {
+  @include respond-to(mobile) {
+    display: none;
+  }
+}
+
+.sidebar-footer {
+  position: absolute;
+  right: 18px;
+  bottom: 18px;
+  left: 18px;
+
+  @include respond-to(mobile) {
+    right: 8px;
+    left: 8px;
+  }
+}
+
+.user-chip {
+  min-height: 54px;
+  border-radius: var(--radius);
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #111c2e;
+
+  strong,
+  small {
+    display: block;
+  }
+
+  strong {
+    color: var(--white);
+    font-size: 12px;
+  }
+
+  small {
+    color: #64748b;
+    font-size: 12px;
+  }
+
+  @include respond-to(mobile) {
+    justify-content: center;
+    padding: 8px;
+
+    div:not(.avatar) {
+      display: none;
+    }
+  }
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--white);
+  background: var(--royal);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.main-panel {
+  min-width: 0;
+}
+
+.topbar {
+  min-height: 72px;
+  border-bottom: 1px solid var(--line);
+  padding: 0 28px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(10px);
+
+  @include respond-to(mobile) {
+    min-height: 86px;
+    padding: 12px 18px;
+    flex-wrap: wrap;
+  }
+}
+
+.crumb {
+  color: var(--muted);
+  font-size: 14px;
+
+  strong {
+    color: var(--ink);
+  }
+
+  @include respond-to(mobile) {
+    width: 100%;
+  }
+}
+
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  @include respond-to(mobile) {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    .btn {
+      width: 100%;
+    }
+  }
+}
+
+.content {
+  padding: 28px;
+
+  @include respond-to(mobile) {
+    padding: 18px;
+  }
+}

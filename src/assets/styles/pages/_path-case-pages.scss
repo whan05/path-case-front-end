@@ -1,0 +1,258 @@
+@use '../abstracts/mixins' as *;
+
+.page-head {
+  margin-bottom: 22px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+
+  h1 {
+    margin: 0;
+    font-size: 28px;
+    line-height: 1.2;
+  }
+
+  p:not(.eyebrow) {
+    margin-top: 6px;
+    color: var(--muted);
+  }
+
+  @include respond-to(mobile) {
+    display: grid;
+
+    .btn {
+      width: 100%;
+    }
+  }
+}
+
+.page-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 10px;
+
+  @include respond-to(mobile) {
+    display: grid;
+    width: 100%;
+  }
+}
+
+.eyebrow {
+  color: var(--royal);
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.eyebrow-on-dark {
+  color: #a7f3d0;
+}
+
+.stats {
+  margin-bottom: 22px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+
+  @include respond-to(tablet) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @include respond-to(mobile) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(320px, 0.8fr);
+  gap: 18px;
+
+  @include respond-to(tablet) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.progress-list,
+.validation-list,
+.timeline,
+.definition {
+  display: grid;
+  gap: 14px;
+}
+
+.progress-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 8px;
+
+  strong {
+    display: block;
+    margin-bottom: 8px;
+  }
+}
+
+.bar {
+  height: 8px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: #e2e8f0;
+
+  span {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: var(--royal);
+  }
+
+  .bar-success {
+    background: var(--jade);
+  }
+}
+
+.split-line {
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.helper-text,
+.modal-helper {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.helper-text {
+  margin-top: 8px;
+}
+
+.company-summary {
+  padding: 18px;
+  display: grid;
+  grid-template-columns: 100px minmax(0, 1fr);
+  align-items: center;
+  gap: 22px;
+
+  h2 {
+    margin-bottom: 6px;
+  }
+
+  p {
+    color: var(--muted);
+  }
+
+  @include respond-to(mobile) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.company-logo {
+  width: 88px;
+  height: 88px;
+  border-radius: var(--radius);
+  display: grid;
+  place-items: center;
+  color: var(--royal);
+  background: #eff6ff;
+  font-family: var(--mono);
+  font-weight: 700;
+}
+
+.resource-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+
+  @include respond-to(tablet) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @include respond-to(mobile) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.filters {
+  margin-bottom: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+
+  input,
+  select {
+    width: auto;
+    min-width: 170px;
+
+    @include respond-to(mobile) {
+      width: 100%;
+    }
+  }
+}
+
+.empty {
+  padding: 40px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  gap: 18px;
+
+  @include respond-to(tablet) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.split-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+
+  @include respond-to(mobile) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.label {
+  display: block;
+  margin-bottom: 6px;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.timeline-item {
+  border-left: 3px solid var(--line);
+  padding: 2px 0 2px 14px;
+
+  strong,
+  small {
+    display: block;
+  }
+
+  small {
+    margin-top: 4px;
+    color: var(--muted);
+  }
+
+  p {
+    margin-top: 8px;
+    font-size: 12px;
+  }
+}
+
+.profile-card {
+  max-width: 700px;
+  padding: 18px;
+
+  .btn {
+    margin-top: 8px;
+  }
+}

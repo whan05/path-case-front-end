@@ -1,0 +1,33 @@
+$breakpoints: (
+  tablet: 1050px,
+  mobile: 760px,
+);
+
+:root {
+  --royal: #2563eb;
+  --denim: #64748b;
+  --jade: #10b981;
+  --white: #ffffff;
+  --ink: #0f172a;
+  --muted: #64748b;
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --line: #e2e8f0;
+  --danger: #dc2626;
+  --warning: #d97706;
+  --shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+  --radius: 8px;
+  --sans: 'Open Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+  --mono: 'Space Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+
+  color: var(--ink);
+  background: var(--bg);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.45;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
